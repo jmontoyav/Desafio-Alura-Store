@@ -62,6 +62,7 @@ El proyecto esta estructurado de la siguiente manera:
   3. Busca el Repositorio: Introduce el nombre de usuario y/o el repositorio de GitHub y presiona Enter.
   4. Selecciona el Archivo: Busca y haz clic en el archivo .ipynb que deseas ejecutar. Colab lo cargará.
   5. Ejecuta las Celdas: Una vez abierto, puedes ejecutar las celdas haciendo clic en el botón de reproducción (▶) en cada celda.
+
 **Importante**.- Para ejecutar todas las celdas has clic en "▶ Ejecutar todo".
 
 
